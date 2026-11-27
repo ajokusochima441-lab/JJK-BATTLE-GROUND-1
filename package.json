@@ -1,0 +1,24 @@
+{
+  "name": "jjk-battle-ground",
+  "version": "1.0.0",
+  "description": "JJK BATTLE GROUND - offline fighting game",
+  "main": "main.js",
+  "author": "JJK BATTLE GROUND",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^34.3.3",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.jjk.battleground",
+    "productName": "JJK BATTLE GROUND",
+    "directories": { "output": "release" },
+    "files": ["main.js", "preload.js", "game/**/*", "package.json"],
+    "win": { "target": ["portable"] },
+    "portable": { "artifactName": "JJK-BATTLE-GROUND-${version}-Portable.${ext}" }
+  }
+}
